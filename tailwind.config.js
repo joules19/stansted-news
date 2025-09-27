@@ -1,0 +1,68 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: [
+    './src/pages/**/*.{js,ts,jsx,tsx,mdx}',
+    './src/components/**/*.{js,ts,jsx,tsx,mdx}',
+    './src/app/**/*.{js,ts,jsx,tsx,mdx}',
+  ],
+  theme: {
+    extend: {
+      colors: {
+        'stansted-blue': {
+          50: '#f0fcfd',
+          100: '#e1f7fa',
+          200: '#c2eff5',
+          300: '#94e2ec',
+          400: '#4dcadb',
+          500: '#0693A1',
+          600: '#05757f',
+          700: '#055c64',
+          800: '#054349',
+          900: '#032a2e',
+        },
+        'aviation-silver': {
+          50: '#f8f9fa',
+          100: '#f1f3f4',
+          200: '#e8eaed',
+          300: '#dadce0',
+          400: '#bdc1c6',
+          500: '#9aa0a6',
+          600: '#80868b',
+          700: '#5f6368',
+          800: '#3c4043',
+          900: '#202124',
+        },
+        'medical-green': {
+          50: '#f0f8f4',
+          100: '#dcf0e3',
+          200: '#b8e1c7',
+          300: '#94d2ab',
+          400: '#70c390',
+          500: '#4cb474',
+          600: '#3d905d',
+          700: '#2e6c46',
+          800: '#1f482e',
+          900: '#0f2417',
+        },
+        'publishing-gold': {
+          50: '#fefcf0',
+          100: '#fdf8e1',
+          200: '#faf0c4',
+          300: '#f7e8a6',
+          400: '#f4e089',
+          500: '#f1d86b',
+          600: '#c1ad56',
+          700: '#918240',
+          800: '#61562b',
+          900: '#302b15',
+        },
+      },
+      fontFamily: {
+        'sans': ['var(--font-ibm-plex-sans)', 'system-ui', 'sans-serif'],
+        'serif': ['var(--font-playfair)', 'Georgia', 'serif'],
+        'mono': ['var(--font-jetbrains)', 'Monaco', 'Consolas', 'monospace'],
+      },
+    },
+  },
+  plugins: [],
+}
